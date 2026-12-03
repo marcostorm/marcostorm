@@ -32,6 +32,7 @@ Próximas peças previstas: mais workers no stack storm-agents conforme fricçã
 - ⚖️ **Visual Jud**: editor jurídico com recursos de Visual Law em Spring Boot 3.5 (arquitetura hexagonal) + Angular 21 standalone com Postgres.
 - 📚 **Paxiúba Literária**: CMS da revista literária Norte/Amazônia em Payload 3.88 + Next 16 + Postgres.
 - 🌳 **Calor & Verde Rio Branco**: pipeline geoespacial que cruza LST (Landsat), NDVI (Sentinel-2) e perda de vegetação por setor censitário IBGE pra gerar ranking de prioridade de plantio.
+- 🗺️ **Geoglifos da Amazônia**: plataforma de catalogação e monitoramento de sítios arqueológicos amazônicos, iniciada após o paper de Pärssinen et al. (Nature, 2026). Cruza o Iphan SICG (2.283 sítios em AC/AM/RO) com alertas DETER-B em janela de 180 dias (5.129 na última ingestão) e flagra 1.552 sítios com desmate em raio de 20km. Portal Leaflet em Docker; pipeline Python sobre WFS geoespacial.
 
 ### Estudos
 - 🎓 **AWS Cloud Practitioner Essentials** pra aprofundar os conhecimentos sobre cloud pública.
