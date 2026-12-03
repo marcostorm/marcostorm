@@ -3,15 +3,20 @@
 
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcostorm) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mhstorms@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcostorm) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=instagram&logoColor=white)](https://instagram.com/stormlab.dev) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mhstorms@gmail.com)
 
 ## 📄 Currículo
 [**Currículo completo (PDF)**](./Marcos_Araujo_Java_Senior_Backend.pdf)
 
 ## 🚧 No que estou trabalhando agora
 
-### Storm Lab: lab de IA engineering interno
-Infraestrutura própria de RAG, servidores MCP e workers autônomos pra amplificar produtividade nos meus produtos. Não é oferta comercial; é ferramental pessoal de senior dev. Cada peça só avança quando a anterior provou valor em uso real.
+### Storm Lab
+
+Marca guarda-chuva com duas vertentes. Site institucional: [marcostorm.com.br](https://marcostorm.com.br).
+
+**Como agência tecnológica**: sites, lojas virtuais, sistemas sob medida e consultoria de TI pra pequenos negócios e profissionais liberais. Entrego, hospedo e opero — software que fica no ar sem quebrar vale mais que software bonito.
+
+**Como lab de IA engineering interno**: infraestrutura própria de RAG, servidores MCP e workers autônomos pra amplificar produtividade nos meus produtos. Não é oferta comercial; é ferramental pessoal de senior dev. Cada peça só avança quando a anterior provou valor em uso real.
 
 Peças construídas:
 - **storm-lab-rag**: RAG local sobre meus códigos, docs e memórias curadas. Postgres + pgvector + `intfloat/multilingual-e5-small` em CPU, chunking por seção em markdown e size-based em código, ingestão incremental por hash. ~765 chunks em 9 projetos, watcher incremental via `storm-rag watch`. Exposto ao Claude Code via MCP (`search_my_code`, `list_projects`, `get_file_context`).
